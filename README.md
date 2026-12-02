@@ -1,2 +1,1 @@
-# Tiny spreadsheet
-node main.ts
+make.fun
